@@ -2,7 +2,7 @@
 
 ***
 
-## [Weeks]()
+## [Weeks](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/1Weeks)
 
 ## [Drive](https://drive.google.com/drive/u/0/folders/1XtJ2P4_rP8oNUEFWdWvpO6XYfG2N-E4O)
 
