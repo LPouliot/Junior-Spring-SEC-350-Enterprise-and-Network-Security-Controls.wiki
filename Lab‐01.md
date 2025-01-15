@@ -247,8 +247,16 @@ Set your DMZ and LAN interfaces to the common IP addresses shown in the spreadsh
 ![image](https://github.com/user-attachments/assets/c684171c-8928-46c3-b78c-009b19315c89)
 
 
+## Gateway and DNS
 
+The SEC350-WAN interface on fw01 needs to be informed on how to get out to the internet.  
 
+We will set both the default gateway and DNS server to the SEC350-Gateway Firewall at 10.0.17.2.
+
+### Note: 
+Notice the “set system name” entry below … Vyos allows for Tab Completion, as well as displaying available commands. 
+
+![image](https://github.com/user-attachments/assets/c847b253-89c8-4eab-80af-bda1d792a785)
 
 
 
