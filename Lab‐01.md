@@ -11,8 +11,6 @@ Many of the commands and configurations used in this lab will be repeated throug
 
 ### IP Assignment Spreadsheet
 
-<html>
-<body>
 <!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 User | WAN/24(Different for each) | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 | WAN/24(Different for each) | LAN/24 | LAN/24 | MGMT/28 | LAN/24 | MGMT/28 | MGMT/28 | MGMT/28
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
