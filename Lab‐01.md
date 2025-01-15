@@ -170,9 +170,22 @@ Make sure you have a static ip that matches the one in the IP assignments spread
 
 Configure your network based upon your Network and IP Address Assignment.  DO NOT USE THE EXAMPLE IP ADDRESS.  Your Default Gateway and DNS will be 10.0.17.2.  Find this IP address on the diagram. 
 
-![image](https://github.com/user-attachments/assets/69e4d0d7-603d-4363-a59c-f3c6b5b106d6)
+![image](https://github.com/user-attachments/assets/95555db9-d4da-47d9-9e44-1113c647d591)
 
 ![image](https://github.com/user-attachments/assets/b11ebcae-32a6-4e22-a0a0-e2ac95d52987)
+
+> Go back to vSphere and restart the client using Restart Guest OS
+
+### Deliverable 1:  
+Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window similar to the following screenshot.
+
+![image](https://github.com/user-attachments/assets/74335f5f-e061-4856-bb8a-b22b490665bc)
+
+
+
+
+
+
 
 
 
