@@ -36,18 +36,31 @@ NGFW:
 
 HINTS:
 > In a yaml config you cannot use tabs you have to use spaces
+>
 > check if DHCP is there with ipconfig/all and look for DHCP Enabled
+>
 > NAT config and Enable DNS forwarding (Gateway and DNS)
+>
 > ens192
+>
 > sudo systemctl restart NetworkManager
+>
 > Install and start HTTP server
+>
 > Firewall configuration (firewall-cmd --permanent --add-service=http)
+>
 > Configure rsyslog (either write it or enable one that is already there, don't have both of them. uncomment the one that is already there)
+>
 > even if the log is coming from UDP or TCP, accept it.
+>
 > Allow firewall ports for syslog (514)
+>
 > rw01 - modify netplan, sending it through DMZ change route, and change gateway to 10.0.17.10
+>
 > On Web01 have either UDP or TCP
+>
 > defining firewall rules in webserver in logsever (define on all servers) *configre rsyslogs to send logs to log1
+>
 > If everything is configured well, you should be able to SSH your servers
 
 ## Include Image from class
