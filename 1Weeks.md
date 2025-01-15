@@ -6,7 +6,7 @@
 
 [Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9001)
 
-[Assignments]()
+[Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Assignments%E2%80%9001)
 
 ***
 ## Week 2:
