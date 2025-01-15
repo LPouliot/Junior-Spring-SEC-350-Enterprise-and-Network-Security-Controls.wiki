@@ -10,19 +10,6 @@ Many of the commands and configurations used in this lab will be repeated throug
 
 [Default Passwords](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit?usp=sharing)
 
-### IP Assignment Spreadsheet
-
-
-
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-  | fw01,edge01 | web01,nginx | log01 | jump | rw01,traveler | wks01 | fw-mgmt | mgmt01(linux) | wazuh(mgmt) | mgmt02(windows) | ca
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-<google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
-User | WAN/24(Different for each) | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 | WAN/24(Different for each) | LAN/24 | LAN/24 | MGMT/28 | LAN/24 | MGMT/28 | MGMT/28 | MGMT/28
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-lily.pouliot | 10.0.17.140 | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 | 10.0.17.40 | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 | 172.16.200.11 | 172.16.200.12
-<!--EndFragment-->
-
 Please consider changing all default passwords to ones known only by you. An exposed system with a known password in the cyber.local lab environment exposes you to attack from anyone who can route to your VM.
 
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-62636486-7fff-606f-f7ae-c7689bf235d6"><div dir="ltr" style="margin-left:0pt;" align="left">
