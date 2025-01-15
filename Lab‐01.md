@@ -14,7 +14,7 @@ Many of the commands and configurations used in this lab will be repeated throug
 
 
 
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
   | fw01,edge01 | web01,nginx | log01 | jump | rw01,traveler | wks01 | fw-mgmt | mgmt01(linux) | wazuh(mgmt) | mgmt02(windows) | ca
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
