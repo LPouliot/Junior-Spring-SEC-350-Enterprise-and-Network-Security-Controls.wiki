@@ -9,6 +9,19 @@ Many of the commands and configurations used in this lab will be repeated throug
 [IP Assignment Spreadsheet](https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?usp=sharing&ouid=103625342804503359069&rtpof=true&sd=true)
 [Default Passwords](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit?usp=sharing)
 
+### IP Assignment Spreadsheet
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+User | WAN/24(Different for each) | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 | WAN/24(Different for each) | LAN/24 | LAN/24 | MGMT/28 | LAN/24 | MGMT/28 | MGMT/28 | MGMT/28
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## Lab 1.1 - Steps
 
 The figure below can appear daunting, but we are going to build this architecture one step at a time.  Our tasks will include establishing a host on the WAN called rw01 (road warrior 1), configuring a firewall and adding two hosts to our DMZ network.
