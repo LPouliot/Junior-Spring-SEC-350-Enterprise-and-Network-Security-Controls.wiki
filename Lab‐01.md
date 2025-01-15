@@ -1,1 +1,49 @@
-# Notes and Submission Points
+# Lab 1.1 - Routing and DMZ
+
+## Pre-Lab: Start Tech Journal
+
+Many of the commands and configurations used in this lab will be repeated throughout the course. Therefore, creating a well organized and thorough Tech Journal is critical to success.  Deliverables 9 and 10 of the lab require submission of your Tech Journal.  Instead of completing at the end, it is ideal to collect your notes as you go through the lab.
+
+## Student IP assignments
+
+[IP Assignment Spreadsheet](https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?usp=sharing&ouid=103625342804503359069&rtpof=true&sd=true)
+[Default Passwords](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit?usp=sharing)
+
+## Lab 1.1 - Steps
+
+The figure below can appear daunting, but we are going to build this architecture one step at a time.  Our tasks will include establishing a host on the WAN called rw01 (road warrior 1), configuring a firewall and adding two hosts to our DMZ network.
+
+Take a look at your network and IP assignments. These can be found on the course CANVAS Home Page Under Resources.  The illustration below shows an example of a student's IP assignments.  An important thing to note is that any WAN IP address such as the first interface on fw01 and rw01 are different for each student.  The italicized IP addresses are the same for all.
+
+
+![{1B32CDBA-0031-4760-BEDB-C1E519A4DFE3}](https://github.com/user-attachments/assets/e1a695e6-e9b1-4a43-aebc-2fa8a5f0d7eb)
+
+DMZ:
+> A Demilitarized Zone is a perimeter network that protects and adds an extra layer of security to and organization's internal local-area network (LAN) from untrusted traffic.
+
+Palo Alto:
+> Best Enterprise firewall 
+> 
+> 300k to 1 Mil (very expensive!)
+
+Why Two Firewalls?:
+> Can set and allow specific ports and be filtered twice before entering Internal Networks
+>
+> Ideal solution is to have two 
+
+## Include Image from class
+
+## Lab 1 - Overview and checklist
+
+In this lab, you will be completing the following configurations.  This is just to give you a picture of where you are headed with the lab - and following the steps below the list will get you there!
+
+### Rw01: 
+This is the “road warrior” linux laptop.  A computer that sits outside your organization's network
+* Add sudo user
+* Configure IP configuration (ip, mask, gateway etc.)
+* Configure IP route to direct certain traffic to the organization’s DMZ
+
+
+
+
+
