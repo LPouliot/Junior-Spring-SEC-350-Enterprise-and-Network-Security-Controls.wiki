@@ -15,7 +15,6 @@ Many of the commands and configurations used in this lab will be repeated throug
 
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
   | fw01,edge01 | web01,nginx | log01 | jump | rw01,traveler | wks01 | fw-mgmt | mgmt01(linux) | wazuh(mgmt) | mgmt02(windows) | ca
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 <google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 User | WAN/24(Different for each) | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 | WAN/24(Different for each) | LAN/24 | LAN/24 | MGMT/28 | LAN/24 | MGMT/28 | MGMT/28 | MGMT/28
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
