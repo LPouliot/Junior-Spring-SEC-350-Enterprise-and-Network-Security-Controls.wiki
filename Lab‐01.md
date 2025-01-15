@@ -135,6 +135,7 @@ This is the organization’s CentOS log server (in DMZ for now)
 ***
 
 ## Configuring rw01
+> Special IP - 10.0.17.40
 
 Login to https://vcenter02.cyber.local from a champlain networked computer.  Use the HTML5 client.
 
@@ -175,12 +176,88 @@ Configure your network based upon your Network and IP Address Assignment.  DO NO
 ![image](https://github.com/user-attachments/assets/b11ebcae-32a6-4e22-a0a0-e2ac95d52987)
 
 > Go back to vSphere and restart the client using Restart Guest OS
+>
+> Create a Snapshot!
 
 ### Deliverable 1:  
 Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows your vsphere console name and your browser window similar to the following screenshot.
 
 ![image](https://github.com/user-attachments/assets/74335f5f-e061-4856-bb8a-b22b490665bc)
 
+## Configuring basic routing on fw01
+
+vyOS is a fully functional but console based network appliance and it is a favorite among networking and security professionals.  Today we are going to deal with it as a **router**, saving firewall functionality for another class.  
+
+Your job will be to join fw01’s three network interfaces to the appropriate networks and provide routing and NAT service to clients residing on those networks.
+
+Adjust the network adapter settings so that they look like this.  Pay particular attention to the mapping of the Network Adapter to the named interface.  You will need to add the third interface.
+
+![image](https://github.com/user-attachments/assets/748370c5-3b02-4221-b2f3-dd183637ffde)
+
+**Pay very close attention to your IP and Network assignments, as a mistake here may cause problems for not just you but other students as well.**
+
+### Configure, Commit, Save and Exit … Learn this!
+
+VyOS configuration is very similar to Cisco.  **Changes are made to the running configuration by entering “configure” mode.**  
+
+These changes are applied to the running configuration via “commit”.  The changes persist after reload only if you “save” them.  You leave configuration mode via the “exit” command.
+
+> Logging into the default, use the default user and password! 
+>
+> type configure to start making changes
+>
+> host-name - fw1-lily
+
+![image](https://github.com/user-attachments/assets/a4c2d06d-4910-4af5-a79d-479845b77bcb)
+
+Repeat exit until you get to a login prompt. Then you should see your new hostname, so go ahead and log in back to configure.
+
+> Logging into the default, use the default user and password!
+
+Accurate hostnames are very important in security logging and monitoring scenarios.  Make sure you do this or the default name (localhost) will be displayed in the logs, thus making it very difficult for you to determine which system produced a given log entry.
+
+
+## Interface Assignment
+
+### Note:
+irst, check if any interfaces are configured with a dhcp. If it is, then you will need to run the delete command as seen below to delete the DHCP configuration. If there is no dhcp configuration, then you do not & can skip it.
+> Show Interfaces (the command to see)
+
+> Did not see dhcp, but if there was, the command is:
+>
+> configure 
+>
+> delete interfaces ethernet eth(num) addresses dhcp 
+>
+> commit
+>
+> save
+
+You should always set a description on each interface.
+
+![image](https://github.com/user-attachments/assets/1efba6c8-0e1d-4695-bcad-209f53544b45)
+
+Do the same for  eth1 (DMZ) and eth2 (LAN).  Make sure you commit and save and exit such that show interfaces now looks like this:
+
+![image](https://github.com/user-attachments/assets/02abd2d2-e44e-4ea0-94fa-5cb61ab40e56)
+
+Set your DMZ and LAN interfaces to the common IP addresses shown in the spreadsheet.  Your IPs for DMZ and LAN should be identical to those shown below.  Your WAN IP Address will be individual.
+
+> eth0 - SEC350-WAN:  IP - 10.0.17.140 | Mask - 24
+>
+> eth1 - SEC350-DMZ:  IP - 172.16.50.2 | Mask - 29
+>
+> eth2 - SEC350-LAN:  IP - 172.16.150.2 | Mask - 24 
+
+> Command: set interfaces ethernet eth(num) address (IPADDRESS)/(MASK)
+> 
+> Remember: configure - commit - save - exit
+
+> _To delete specific interfaces_
+>
+> delete interface ethernet eth(num)
+
+![image](https://github.com/user-attachments/assets/c684171c-8928-46c3-b78c-009b19315c89)
 
 
 
