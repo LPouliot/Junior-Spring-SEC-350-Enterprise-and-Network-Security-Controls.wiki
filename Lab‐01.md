@@ -7,6 +7,7 @@ Many of the commands and configurations used in this lab will be repeated throug
 ## Student IP assignments
 
 [IP Assignment Spreadsheet](https://docs.google.com/spreadsheets/d/1QfUMFhFyiDqfvJU24Fav5s71LYY_LKGA/edit?usp=sharing&ouid=103625342804503359069&rtpof=true&sd=true)
+
 [Default Passwords](https://docs.google.com/document/d/1h97gchVRnHQyo4mL3GtkHYTuKJqeFtwbqCwcLnZ1Reo/edit?usp=sharing)
 
 ### IP Assignment Spreadsheet
@@ -16,6 +17,23 @@ User | WAN/24(Different for each) | DMZ/29 | LAN/24 | DMZ/29 | DMZ/29 | DMZ/29 |
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 lily.pouliot | 10.0.17.140 | 172.16.50.2 | 172.16.150.2 | 172.16.50.3 | 172.16.50.5 | 172.16.50.4 | 10.0.17.40 | 172.16.150.50 | 172.16.150.3 | 172.16.200.2 | 172.16.150.10 | 172.16.200.10 | 172.16.200.11 | 172.16.200.12
 <!--EndFragment-->
+
+Please consider changing all default passwords to ones known only by you. An exposed system with a known password in the cyber.local lab environment exposes you to attack from anyone who can route to your VM.
+
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-62636486-7fff-606f-f7ae-c7689bf235d6"><div dir="ltr" style="margin-left:0pt;" align="left">
+System | Username | Password | Notes
+-- | -- | -- | --
+All CentOS / Rocky VMs | root | Ch@mpl@1n!22 |  
+All CentOS / Rocky VMs | champuser (if present) | Ch@mpl@1n!22 |  
+xubuntu VMs | champuser | Ch@mpl@1n!22 |  
+Ubuntu Servers | champuser | Ch@mpl@1n!22 |  
+pfsense | admin | pfsense |  
+Windows 10 | champuser | Ch@mpl@1n!22 |  
+Server 2019 | Administrator | no password | Please set the password
+vyos | vyos | Ch@mpl@1n!22 |  
+Kali Linux | champuser | Ch@mpl@1n!22 |  
+</div></b><!--EndFragment-->
+
 
 ## Lab 1.1 - Steps
 
