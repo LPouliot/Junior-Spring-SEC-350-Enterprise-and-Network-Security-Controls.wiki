@@ -259,5 +259,7 @@ Notice the “set system name” entry below … Vyos allows for Tab Completion,
 ![image](https://github.com/user-attachments/assets/c847b253-89c8-4eab-80af-bda1d792a785)
 
 
+### Deliverable 2.  
+Successfully ping google.com and provide a screenshot similar to the one below.
 
-
+![image](https://github.com/user-attachments/assets/a4f5e48b-8875-4c5f-87bb-76ccdc4ab226)
