@@ -132,4 +132,47 @@ This is the organization’s CentOS log server (in DMZ for now)
 * Set firewall rules
 * Configure as rsyslog server
 
+***
+
+## Configuring rw01
+
+Login to https://vcenter02.cyber.local from a champlain networked computer.  Use the HTML5 client.
+
+rw01 is a Linux system based upon Ubuntu (xubuntu) that will be used to test your firewall defenses. Find the Virtual machine's settings and ensure that your system is on the correct network.
+
+> Actions - Edit Settings
+
+![image](https://github.com/user-attachments/assets/6628249f-46ed-4d30-802f-85f5359199c8)
+
+Secure your champuser default account by changing the password
+> Pass: Gu!nea
+
+![image](https://github.com/user-attachments/assets/b6f51949-6367-4c70-a978-23f74020d97e)
+
+Add a new sudo user called yourname
+> lily
+> Pass - the same
+
+![image](https://github.com/user-attachments/assets/1dbe3c94-7626-417e-ae85-2c818bdb3cc7)
+
+Set your hostname
+
+![image](https://github.com/user-attachments/assets/730cb6ef-3e1c-4171-bb7b-ab4e097374ae)
+
+Make sure you have a static ip that matches the one in the IP assignments spreadsheet.
+> Click on the network icon on the top right
+>
+> Edit connections
+>
+> Wired Connections 1 - Then the setting symbol 
+>
+> IPv4 settings - Add Additional Static Addresses
+
+Configure your network based upon your Network and IP Address Assignment.  DO NOT USE THE EXAMPLE IP ADDRESS.  Your Default Gateway and DNS will be 10.0.17.2.  Find this IP address on the diagram. 
+
+![image](https://github.com/user-attachments/assets/28dcc328-e917-4774-8cfd-1d3c18f90643)
+
+![image](https://github.com/user-attachments/assets/b11ebcae-32a6-4e22-a0a0-e2ac95d52987)
+
+
 
