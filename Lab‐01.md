@@ -128,6 +128,8 @@ Login to https://vcenter02.cyber.local from a champlain networked computer.  Use
 
 rw01 is a Linux system based upon Ubuntu (xubuntu) that will be used to test your firewall defenses. Find the Virtual machine's settings and ensure that your system is on the correct network.
 
+![image](https://github.com/user-attachments/assets/7d9e2e93-4879-4b21-9a53-e7d5b7707280)
+
 > Actions - Edit Settings
 
 ![image](https://github.com/user-attachments/assets/6628249f-46ed-4d30-802f-85f5359199c8)
@@ -172,6 +174,8 @@ Using rw01's web browser, go to champlain.edu.  Take a screenshot that shows you
 ![image](https://github.com/user-attachments/assets/74335f5f-e061-4856-bb8a-b22b490665bc)
 
 ## Configuring basic routing on fw01
+
+![image](https://github.com/user-attachments/assets/41bcc745-cccb-40ad-8916-d897e5e0f92f)
 
 vyOS is a fully functional but console based network appliance and it is a favorite among networking and security professionals.  Today we are going to deal with it as a **router**, saving firewall functionality for another class.  
 
@@ -263,3 +267,32 @@ Notice the “set system name” entry below … Vyos allows for Tab Completion,
 Successfully ping google.com and provide a screenshot similar to the one below.
 
 ![image](https://github.com/user-attachments/assets/a4f5e48b-8875-4c5f-87bb-76ccdc4ab226)
+
+## Configuring web01
+
+Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  Ensure web01’s network adapter is on the SEC350-DMZ Network.
+
+![image](https://github.com/user-attachments/assets/e8f5e369-6e49-4a22-b6fd-18406e6b7a78)
+
+![image](https://github.com/user-attachments/assets/b6c17fe7-72cd-4e77-af78-620ddebf7acf)
+
+You should recall how to set an IP address and hostname in CentOS Linux (SYS 255), so this process should be rather familiar.  Remember: the DMZ is a /29, and not a /24.
+
+### [Notes from SYS265-Lab05 / Automation with Ansible](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9006)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
