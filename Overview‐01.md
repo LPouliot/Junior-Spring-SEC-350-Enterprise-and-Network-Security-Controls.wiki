@@ -8,7 +8,7 @@ By the end of this week, students should be able to:
 * Configure the basis of both our routed infrastructure as well as our logging infrastructure.
 
 # Lectures
-[Week 1 IntroLinks to an external site.](https://docs.google.com/presentation/d/1W1Goi935kaXSUw8cz2OQNUQprPz-xMV3/edit?usp=drive_link&ouid=103625342804503359069&rtpof=true&sd=true)
+[Week 1 Intro](https://docs.google.com/presentation/d/1W1Goi935kaXSUw8cz2OQNUQprPz-xMV3/edit?usp=drive_link&ouid=103625342804503359069&rtpof=true&sd=true)
 
 # Reading
 * [Chapter 1 - Enterprise Cyber SecurityLinks to an external site.](https://learning-oreilly-com.cobalt.champlain.edu/library/view/enterprise-cybersecurity-how/9781430260837/9781430260820_Ch01.xhtml) (Do the reading...)
