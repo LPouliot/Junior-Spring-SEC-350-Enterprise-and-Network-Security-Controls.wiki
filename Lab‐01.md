@@ -348,13 +348,9 @@ Take special note of the broadcast address.  A /29 is a lot smaller than a /24 i
 >
 > save
 >
-> exit
-
-![image](https://github.com/user-attachments/assets/35d5a39a-1be1-41aa-bf78-a485fb94c321)
-
 > show nat source rule 
 
-![image](https://github.com/user-attachments/assets/421a1130-d2d8-4ceb-a65e-fa15b7007133)
+![image](https://github.com/user-attachments/assets/b729e15b-f3b4-4efc-b868-ac52b65aebc7)
 
 On web01, you should now be able to ping by IP address, but not hostname yet:
 
