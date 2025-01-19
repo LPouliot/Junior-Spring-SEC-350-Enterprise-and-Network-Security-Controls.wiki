@@ -34,7 +34,8 @@ Select the VMs and Templates Tab (the second one over) and navigate the folders 
 ### Deliverable 1.  
 Take a screenshot similar to the one below showing your virtual machines.
 
-![image](https://github.com/user-attachments/assets/2f387e2c-fdbd-4414-8433-cb07de06a90d)
+![image](https://github.com/user-attachments/assets/88043f72-6266-46d8-9932-99e599dedeac)
+
 
 
 
