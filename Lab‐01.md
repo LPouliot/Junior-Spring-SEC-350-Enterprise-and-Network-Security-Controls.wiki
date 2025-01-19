@@ -280,19 +280,85 @@ You should recall how to set an IP address and hostname in CentOS Linux (SYS 255
 
 ### [Notes from SYS265-Lab05 / Automation with Ansible](https://github.com/LPouliot/Soph-Spring-SYS-265-System-Admin-II/wiki/Lab%E2%80%9006)
 
+> Ip Addr- 172.16.50.3/29
+>
+> Gateway: 172.15.50.2
+> 
+> DNS Server: 172.16.50.2
+
+How to make the changes:
+>
+> nmtui 
+
+![image](https://github.com/user-attachments/assets/b00ccfa3-321c-41fd-b641-5bb81de3e36b)
+
+Set system hostname
+
+![image](https://github.com/user-attachments/assets/2650d30d-6844-4b15-adb7-5a35372625ee)
+
+Restart the network
+
+> systemctl restart NetworkManager
+>
+> systemctl status NetworkManager
+
+Add a sudo user called "yourname"
+
+Make sure to change the password for root and the default password for champuser to something you know and that others do not.
+
+> useradd lilyadmin
+>
+> passwd lilyadmin
+> 
+> usermod -aG wheel lilyadmin
+
+first log into new admin
+
+You will need to set the IP/Netmask, Gateway, DNS Servers and Automatically connect.  Note that the DMZ interface of fw01 is pingable from web01.
+
+![image](https://github.com/user-attachments/assets/2f76c6a4-fc66-4e4b-847f-f4b4517e1a7f)
+
+> ifconfig 
+
+For systems in the DMZ, your **gateway and DNS server** will be the DMZ interface on fw01 or 172.16.50.2
+
+![image](https://github.com/user-attachments/assets/b75f777a-a503-46e7-a6c9-70614bcc7fa7)
+
+Try to ping google.com or 8.8.8.8 from web01.  
+
+It will fail because fw01 is not configured to translate IP addresses from the DMZ yet, nor is it configured to forward DNS from the DMZ Subnet.  
+
+Take special note of the broadcast address.  A /29 is a lot smaller than a /24 isn't it?
+
+![image](https://github.com/user-attachments/assets/ee382182-61c2-4d38-a12c-96780b4efbb9)
+
+## Configuring fw01 for NAT and DNS Forwarding on fw01.
+
+> configure
+>
+> set nat source rule 10 description "NAT FROM DMZ to WAN"
+>
+> set nat source rule 10 outbound-interface eth0
+>
+> set nat source rule 10 source address 172.16.50.0/29
+>
+> set nat source rule 10 translation address masquerade
+>
+> commit
+>
+> save
+>
+> exit
+
+![image](https://github.com/user-attachments/assets/35d5a39a-1be1-41aa-bf78-a485fb94c321)
+
+> show nat source rule 
+
+![image](https://github.com/user-attachments/assets/421a1130-d2d8-4ceb-a65e-fa15b7007133)
+
+On web01, you should now be able to ping by IP address, but not hostname yet:
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+### Deliverable 3:  
+Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com
 
