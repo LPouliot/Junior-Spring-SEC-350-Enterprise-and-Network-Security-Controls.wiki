@@ -524,13 +524,13 @@ NOTE: make sure to type http://172.16.50.3 as the browser may default to https
 
 log01 will be receiving syslog traffic from fw01 and web01.  Figure out how to allow UDP and TCP 514 for syslog traffic **permanently.** 
 
-On web01:
+On web01: (do not mind the (), it's to show the symbols inside)
 
-> sudo nano /etc/rsyslog.conf
+> sudo nano /etc/rsyslog.conf 
 
-> **.** @172.16.50.5:514   #UDP Syslog
+> (*).(*) @172.16.50.5:514   #UDP Syslog
 >
-> **.** @@172.16.50.5:514  #TCP Syslog
+> (*).(*) @@172.16.50.5:514  #TCP Syslog
 >
 > logger -n 172.16.50.5 -P 514 "Test log from web01"
 
