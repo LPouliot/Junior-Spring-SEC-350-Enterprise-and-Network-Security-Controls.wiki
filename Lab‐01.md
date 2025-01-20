@@ -435,6 +435,48 @@ log into new admin
 ## Deliverable 5:  
 Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
 
+![image](https://github.com/user-attachments/assets/a03a06a6-530f-4ba8-9853-9f7c9a95b08a)
+
+## Configuring httpd on web01
+
+Figure out how to Install (if not already installed for you), enable and start httpd.
+
+Install and Start HTTP Server (httpd)
+>
+> sudo yum install -y httpd
+>
+> sudo systemctl start httpd
+>
+> sudo systemctl enable httpd
+>
+> sudo systemctl status httpd
+
+![image](https://github.com/user-attachments/assets/99799bcd-02c3-4a50-8778-e2811926d1a7)
+
+## Configuring firewall on web01
+
+Figure out how to add either the ports (80,443 TCP) or services (http, https) required for your http server.  
+
+Firewall configuration for HTTP/HTTPS:
+>
+> sudo firewall-cmd --permanent --add-service=http
+>
+> sudo firewall-cmd --permanent --add-service=https
+>
+> sudo firewall-cmd --reload
+
+
+## Testing httpd on web01 from rw01
+
+rw01's default gateway is 10.0.17.2, we need to tell it that any address in your DMZ should route via your firewall’s WAN interface.  
+
+We do this with a static route on rw01. Remember, your IP address will not be the same as the following illustration, so refer to your WAN assignment.  
+
+In this case, we are saying that anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.1XX router.
+
+
+
+
 
 
 
