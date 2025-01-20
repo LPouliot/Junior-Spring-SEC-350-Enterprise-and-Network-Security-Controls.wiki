@@ -343,14 +343,13 @@ Take special note of the broadcast address.  A /29 is a lot smaller than a /24 i
 > set nat source rule 10 source address 172.16.50.0/29
 >
 > set nat source rule 10 translation address masquerade
->
 > commit
 >
 > save
 >
-> show nat source rule 
+> show nat source rule 10
 
-![image](https://github.com/user-attachments/assets/b729e15b-f3b4-4efc-b868-ac52b65aebc7)
+![image](https://github.com/user-attachments/assets/76465f40-2472-4b0a-bf05-64c865f61baf)
 
 On web01, you should now be able to ping by IP address, but not hostname yet:
 
