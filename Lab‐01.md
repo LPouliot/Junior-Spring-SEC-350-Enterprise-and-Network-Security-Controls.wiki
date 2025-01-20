@@ -502,7 +502,7 @@ rw01 is not connecting to HTTP://172.16.50.3. It is set to use 10.0.17.2 as the 
 
 > sudo nano /etc/netplan/01-netcfg.yaml
 
-![image](https://github.com/user-attachments/assets/1b3291e0-2b25-4e8b-9f97-419990a3c4d5)
+![image](https://github.com/user-attachments/assets/c897c18a-92b6-4541-9d56-51321a298ebe)
 
 > sudo netplan apply
 >
@@ -510,15 +510,59 @@ rw01 is not connecting to HTTP://172.16.50.3. It is set to use 10.0.17.2 as the 
 
 Then on Rw01, change the gateway to 10.0.17.140
 
-![image](https://github.com/user-attachments/assets/5ea2312f-997e-4919-bc03-b24289bbc240)
-
+![image](https://github.com/user-attachments/assets/c5401aa6-5ac8-476b-9840-4cbc56e541d7)
 
 ## Deliverable 6:  
 Submit a screenshot showing rw01 successfully browsing the test page on your httpd server.
 
 NOTE: make sure to type http://172.16.50.3 as the browser may default to https
 
+![image](https://github.com/user-attachments/assets/f89d092a-84ed-4ef6-a4fd-079f5d1d781a)
 
+
+## Configuring rsyslog services on log01
+
+log01 will be receiving syslog traffic from fw01 and web01.  Figure out how to allow UDP and TCP 514 for syslog traffic **permanently.** 
+
+On web01:
+
+> sudo nano /etc/rsyslog.conf
+
+> *.* @172.16.50.5:514   #UDP Syslog
+>
+> *.* @@172.16.50.5:514  #TCP Syslog
+>
+> logger -n 172.16.50.5 -P 514 "Test log from web01"
+
+On log01:
+
+>
+> sudo systemctl restart rsyslog
+>
+> sudo tail -f /var/log/messages
+
+
+NOTE: rsyslog should be installed and running on log01 (systemctl status rsyslog) If rsyslog is not present, figure out how to install it.
+
+Check if rsyslog is  installed on web01 and log01:
+
+> rpm -q rsyslog
+>
+> sudo yum install -y rsyslog
+>
+> sudo systemctl status rsyslog
+>
+> sudo systemctl enable --now rsyslog
+>
+> sudo firewall-cmd --list-all
+>
+> sudo firewall-cmd --permanent --add-port=514/udp
+>
+> sudo firewall-cmd --permanent --add-port=514/tcp
+>
+> sudo firewall-cmd --reload
+>
+> sudo firewall-cmd --list-all 
 
 
 
