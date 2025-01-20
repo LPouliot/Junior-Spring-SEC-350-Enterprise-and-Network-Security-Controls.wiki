@@ -312,7 +312,7 @@ Make sure to change the password for root and the default password for champuser
 > 
 > usermod -aG wheel lilyadmin
 
-first log into new admin
+log into new admin
 
 You will need to set the IP/Netmask, Gateway, DNS Servers and Automatically connect.  Note that the DMZ interface of fw01 is pingable from web01.
 
@@ -356,4 +356,82 @@ On web01, you should now be able to ping by IP address, but not hostname yet:
 
 ### Deliverable 3:  
 Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com
+
+![image](https://github.com/user-attachments/assets/870d2ceb-5b06-41d1-96ad-4360e7a45d36)
+
+## Configuring fw01 for DNS forwarding
+
+Tell fw1 to forward DNS requests from the DMZ interface.
+
+> config
+> 
+> set service dns forwarding listen-address 172.16.50.2
+>
+> set service dns forwarding allow-from 172.16.50.0/29
+>
+> set service dns forwarding system
+>
+> commit 
+>
+> save
+
+You should now be able to ping resolve DNS
+
+### Deliverable 4:  
+Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.
+
+![image](https://github.com/user-attachments/assets/cbf04433-1f06-4407-b6e0-9704c155c0be)
+
+
+## Configuring log01
+
+We are going to _initially_ put our log server on the DMZ network, & later we will place this server in a segmented area of our network.
+
+**Make sure log01 is on the DMZ network.**
+
+![image](https://github.com/user-attachments/assets/b010fd2d-c25d-4a17-9759-2aa922b91e34)
+
+Configure log01 with an IP address ending in .5.
+>
+> IP: 172.16.50.5/29
+>
+> Gateway: 172.15.50.2
+> 
+> DNS Server: 172.16.50.2
+
+![image](https://github.com/user-attachments/assets/b9e0cba0-d3fb-42ea-b601-c3daa2efd5df)
+
+Set system hostname
+
+![image](https://github.com/user-attachments/assets/025e123c-c5c6-43fd-a465-c4c962d7e53b)
+
+Restart the network
+
+> systemctl restart NetworkManager
+>
+> systemctl status NetworkManager
+
+Add a sudo user called "yourname"
+
+Make sure to change the password for root and the default password for champuser to something you know and that others do not.
+
+> useradd lilyadmin
+>
+> passwd lilyadmin
+> 
+> usermod -aG wheel lilyadmin
+
+log into new admin
+
+
+## Deliverable 5:  
+Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
+
+
+
+
+
+
+
+
 
