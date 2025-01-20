@@ -282,7 +282,7 @@ You should recall how to set an IP address and hostname in CentOS Linux (SYS 255
 
 > Ip Addr- 172.16.50.3/29
 >
-> Gateway: 172.15.50.2
+> Gateway: 172.16.50.2
 > 
 > DNS Server: 172.16.50.2
 
@@ -397,11 +397,11 @@ Configure log01 with an IP address ending in .5.
 >
 > IP: 172.16.50.5/29
 >
-> Gateway: 172.15.50.2
+> Gateway: 172.16.50.2
 > 
 > DNS Server: 172.16.50.2
 
-![image](https://github.com/user-attachments/assets/b9e0cba0-d3fb-42ea-b601-c3daa2efd5df)
+![image](https://github.com/user-attachments/assets/0e2c5c39-901c-4ca3-8ee1-cb3f4fff1cb5)
 
 Set system hostname
 
