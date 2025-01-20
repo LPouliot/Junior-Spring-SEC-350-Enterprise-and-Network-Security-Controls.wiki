@@ -502,10 +502,11 @@ rw01 is not connecting to HTTP://172.16.50.3. It is set to use 10.0.17.2 as the 
 
 > sudo nano /etc/netplan/01-netcfg.yaml
 
-`
-network:
-  version: 2
-  renderer: networkd
+![image](https://github.com/user-attachments/assets/45a98208-2403-4fd5-964d-85130d272c7b)
+
+`network:`
+`  version: 2`
+`  renderer: networkd`
   ethernets:
     ens160:show
       dhcp4: no
@@ -517,7 +518,7 @@ network:
         routes:
           - to: 172.16.50.0/29
             via: 10.0.17.140
-`
+
 
 > sudo netplan apply
 
