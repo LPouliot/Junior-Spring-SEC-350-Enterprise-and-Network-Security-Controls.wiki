@@ -387,6 +387,8 @@ Submit a successful ping to google.com from web01, and make sure your hostname i
 
 We are going to _initially_ put our log server on the DMZ network, & later we will place this server in a segmented area of our network.
 
+![image](https://github.com/user-attachments/assets/08bccae6-9bde-496f-862c-2d8352f9d2ce)
+
 **Make sure log01 is on the DMZ network.**
 
 ![image](https://github.com/user-attachments/assets/b010fd2d-c25d-4a17-9759-2aa922b91e34)
