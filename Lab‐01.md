@@ -502,17 +502,21 @@ rw01 is not connecting to HTTP://172.16.50.3. It is set to use 10.0.17.2 as the 
 
 > sudo nano /etc/netplan/01-netcfg.yaml
 
-![image](https://github.com/user-attachments/assets/91271a94-1503-4578-9ae0-4cb87894d59f)
+![image](https://github.com/user-attachments/assets/1b3291e0-2b25-4e8b-9f97-419990a3c4d5)
 
 > sudo netplan apply
+>
+> 
 
 Then on Rw01, change the gateway to 10.0.17.140
+
+![image](https://github.com/user-attachments/assets/5ea2312f-997e-4919-bc03-b24289bbc240)
 
 
 ## Deliverable 6:  
 Submit a screenshot showing rw01 successfully browsing the test page on your httpd server.
 
-NOTE:make sure to type http://172.16.50.3/  as the browser may default to https
+NOTE: make sure to type http://172.16.50.3 as the browser may default to https
 
 
 
