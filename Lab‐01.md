@@ -425,6 +425,12 @@ Make sure to change the password for root and the default password for champuser
 
 log into new admin
 
+> sudo firewall-cmd --permanent --add-port=514/udp
+>
+> sudo firewall-cmd --permanent --add-port=514/tcp
+>
+> sudo firewall-cmd --reload
+
 
 ## Deliverable 5:  
 Submit a screenshot of your ifconfig followed by a successful ping to google.com from log01
