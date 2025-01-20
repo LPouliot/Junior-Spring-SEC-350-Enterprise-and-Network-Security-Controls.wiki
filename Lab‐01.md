@@ -528,9 +528,9 @@ On web01:
 
 > sudo nano /etc/rsyslog.conf
 
-> *.* @172.16.50.5:514   #UDP Syslog
+> **.** @172.16.50.5:514   #UDP Syslog
 >
-> *.* @@172.16.50.5:514  #TCP Syslog
+> **.** @@172.16.50.5:514  #TCP Syslog
 >
 > logger -n 172.16.50.5 -P 514 "Test log from web01"
 
