@@ -544,7 +544,7 @@ On log01:
 
 NOTE: rsyslog should be installed and running on log01 (systemctl status rsyslog) If rsyslog is not present, figure out how to install it.
 
-Check if rsyslog is  installed on web01 and log01:
+Check if rsyslog is  installed on web01:
 
 > rpm -q rsyslog
 >
