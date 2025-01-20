@@ -470,9 +470,64 @@ Firewall configuration for HTTP/HTTPS:
 
 rw01's default gateway is 10.0.17.2, we need to tell it that any address in your DMZ should route via your firewall’s WAN interface.  
 
-We do this with a static route on rw01. Remember, your IP address will not be the same as the following illustration, so refer to your WAN assignment.  
+We do this with a static route on rw01. 
 
-In this case, we are saying that anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.1XX router.
+In this case, we are saying that anything addressed to the 172.16.50.0/29 network will go through the 10.0.17.140 router.
+
+> Edit connections 
+> 
+> Wired connection 1 - setting symbol
+>
+> IPv4
+>
+> Routes...
+>
+> Add 
+
+![image](https://github.com/user-attachments/assets/46da899c-f835-4ace-bae8-4ef7a53712bf)
+
+> OK
+>
+> SAVE!!
+
+![image](https://github.com/user-attachments/assets/e24e0238-1405-4744-ba25-bad83b604581)
+
+Make sure to restart your network through the gui or from a privileged terminal command.
+>
+> systemctl restart NetworkManager.service.
+
+## Troubleshooting 
+
+rw01 is not connecting to HTTP://172.16.50.3. It is set to use 10.0.17.2 as the default gateway, but it needs a static route for the DMZ network (172.16.50.0/29). to route through fw01's WAN interface (10.0.17.140)
+
+> sudo nano /etc/netplan/01-netcfg.yaml
+
+`
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens160:show
+      dhcp4: no
+      addresses:
+        - 10.0.17.40/24
+      nameservers:
+        addresses:
+          - 10.0.17.2
+        routes:
+          - to: 172.16.50.0/29
+            via: 10.0.17.140
+`
+
+> sudo netplan apply
+
+Then on Rw01, change the gateway to 10.0.17.140
+
+
+## Deliverable 6:  
+Submit a screenshot showing rw01 successfully browsing the test page on your httpd server.
+
+NOTE:make sure to type http://172.16.50.3/  as the browser may default to https
 
 
 
