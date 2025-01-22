@@ -603,15 +603,15 @@ Configure rsyslog to send logs to log01 via web01:
 
 On web01
 
-sudo nano /etc/rsyslog.d/sec360.conf
+> sudo nano /etc/rsyslog.d/sec360.conf
 
 ![image](https://github.com/user-attachments/assets/7e9325ac-93db-4efd-b76d-f48445989dc5)
 
-sudo systemctl restart rsyslog
-
-sudo systemctl status rsyslog
-
-logger -p user.notice "Test log from web01 to log01"
+> sudo systemctl restart rsyslog
+>
+> sudo systemctl status rsyslog
+>
+> logger -p user.notice "Test log from web01 to log01"
 
 
 ## Test rsyslog messaging from web01 to log01
