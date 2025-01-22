@@ -599,7 +599,9 @@ the line in sec350.conf means:
 
 > sudo systemctl restart rsyslog
 
-Configure rsyslog to send logs to log01:
+Configure rsyslog to send logs to log01 via web01:
+
+On web01
 
 sudo nano /etc/rsyslog.d/sec360.conf
 
