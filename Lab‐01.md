@@ -566,7 +566,7 @@ On log01:
 >
 > sudo tail -f /var/log/messages
 
-![image](https://github.com/user-attachments/assets/d68f219f-0730-413d-bbf7-22d269478a9a)
+![image](https://github.com/user-attachments/assets/b083c6a1-8891-475d-8fc8-d50686c48643)
 
 On log01, the /etc/rsyslog.conf file needs to be modified to receive syslog messages over ports 514 tcp and udp.  Uncomment the appropriate lines (see below) and restart the rsyslog service.
 
