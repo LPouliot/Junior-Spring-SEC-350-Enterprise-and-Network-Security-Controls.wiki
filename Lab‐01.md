@@ -619,10 +619,28 @@ On web01, use the local logger utility to send a syslog message
 > sudo systemctl restart rsyslog
 >
 > logger -t test TESTFROMWEB01TOLOG1
+>
+> If it does not work: logger -n 172.16.50.5 -t test: TESTFROMWEB01TOLOG01
 
+### Deliverable 7:  
+Take a screenshot that shows the test message arriving in log01’s /var/log/messages file from web01.  It should look like the last line:
 
+![image](https://github.com/user-attachments/assets/1f9d683b-8227-45ff-a51c-e0b2621df848)
 
+## rw01->SSH->web01->SSH->log01
 
+From rw01, use a SSH session to login to web01, from that SSH session login to log01.
 
+rw01 to web01
 
+> ssh lilyadmin@172.16.50.3
+
+web01 to log01
+
+> ssh lilyadmin@172.16.50.5
+
+### Deliverable 8:  
+Provide a screenshot that shows this layered ssh session.  It should look similar to this:
+
+![image](https://github.com/user-attachments/assets/4345f827-12ff-4d18-8ae7-adf7bd988578)
 
