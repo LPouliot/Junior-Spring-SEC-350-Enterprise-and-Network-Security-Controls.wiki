@@ -528,11 +528,12 @@ On web01: (do not mind the (), it's to show the symbols inside)
 
 > sudo nano /etc/rsyslog.conf 
 
-> (*).(*) @172.16.50.5:514   #UDP Syslog
+![image](https://github.com/user-attachments/assets/d0cd2ddb-99c4-4f75-b6bd-04886e5a69e2)
+
 >
-> (*).(*) @@172.16.50.5:514  #TCP Syslog
 >
-> logger -n 172.16.50.5 -P 514 "Test log from web01"
+
+logger -n 172.16.50.5 -P 514 "Test log from web01"
 
 On log01:
 
