@@ -593,12 +593,6 @@ the line in sec350.conf means:
 * @=UDP, @@ means TCP, so we are only going to send UDP
 * 172.16.50.5=Remote Syslog Server
 
-> sudo nano /etc/rsyslog.d/sec350.conf
-
-![image](https://github.com/user-attachments/assets/f8294f10-5052-4078-9fa7-85461a567e97)
-
-> sudo systemctl restart rsyslog
-
 Configure rsyslog to send logs to log01 via web01:
 
 On web01
