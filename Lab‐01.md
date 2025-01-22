@@ -522,26 +522,7 @@ NOTE: make sure to type http://172.16.50.3 as the browser may default to https
 
 ## Configuring rsyslog services on log01
 
-log01 will be receiving syslog traffic from fw01 and web01.  Figure out how to allow UDP and TCP 514 for syslog traffic **permanently.** 
-
-On web01: (do not mind the (), it's to show the symbols inside)
-
-> sudo nano /etc/rsyslog.conf 
-
-![image](https://github.com/user-attachments/assets/d0cd2ddb-99c4-4f75-b6bd-04886e5a69e2)
-
->
->
-
-logger -n 172.16.50.5 -P 514 "Test log from web01"
-
-On log01:
-
->
-> sudo systemctl restart rsyslog
->
-> sudo tail -f /var/log/messages
-
+### [How To View and Configure Linux Logs on Ubuntu, Debian, and CentOS](https://www.digitalocean.com/community/tutorials/how-to-view-and-configure-linux-logs-on-ubuntu-debian-and-centos)
 
 NOTE: rsyslog should be installed and running on log01 (systemctl status rsyslog) If rsyslog is not present, figure out how to install it.
 
@@ -565,8 +546,83 @@ Check if rsyslog is  installed on web01:
 >
 > sudo firewall-cmd --list-all 
 
+![image](https://github.com/user-attachments/assets/5f660c8b-d579-433b-95bb-d5bc9cc27d6a)
 
 
+log01 will be receiving syslog traffic from fw01 and web01.  Figure out how to allow UDP and TCP 514 for syslog traffic **permanently.** 
+
+On web01: 
+
+> sudo nano /etc/rsyslog.conf 
+
+![image](https://github.com/user-attachments/assets/f08bfc3f-9710-444a-8bec-a5888731cbfc)
+
+logger -n 172.16.50.5 -P 514 "Test log from web01"
+
+On log01:
+
+>
+> sudo systemctl restart rsyslog
+>
+> sudo tail -f /var/log/messages
+
+![image](https://github.com/user-attachments/assets/d68f219f-0730-413d-bbf7-22d269478a9a)
+
+On log01, the /etc/rsyslog.conf file needs to be modified to receive syslog messages over ports 514 tcp and udp.  Uncomment the appropriate lines (see below) and restart the rsyslog service.
+
+![image](https://github.com/user-attachments/assets/8a7dd3f0-36c2-4924-95e3-c78eb8a0099d)
+
+> sudo systemctl restart rsyslog
+
+You can check to see if rsyslog is listening appropriately to these ports 
+
+![image](https://github.com/user-attachments/assets/a19667dd-31b7-4cb8-b5f3-980c3401a5af)
+
+
+## Configuring rsyslog client on web01
+
+NOTE: rsyslog may not be installed and running on web01. Use systemctl status to test.  If it is not, easy to install with “yum install rsyslog” 
+
+![image](https://github.com/user-attachments/assets/dc71bb49-d0cb-49aa-9703-a992183e0b77)
+
+Create the following file: /etc/rsyslog.d/sec350.conf and restart rsyslog on web01
+
+the line in sec350.conf means:
+* user=syslog facility
+* notice=syslog priority
+* @=UDP, @@ means TCP, so we are only going to send UDP
+* 172.16.50.5=Remote Syslog Server
+
+> sudo nano /etc/rsyslog.d/sec350.conf
+
+![image](https://github.com/user-attachments/assets/f8294f10-5052-4078-9fa7-85461a567e97)
+
+> sudo systemctl restart rsyslog
+
+Configure rsyslog to send logs to log01:
+
+sudo nano /etc/rsyslog.d/sec360.conf
+
+![image](https://github.com/user-attachments/assets/7e9325ac-93db-4efd-b76d-f48445989dc5)
+
+sudo systemctl restart rsyslog
+
+sudo systemctl status rsyslog
+
+logger -p user.notice "Test log from web01 to log01"
+
+
+## Test rsyslog messaging from web01 to log01
+
+On log01: 
+
+> sudo tail -f the /var/log/messages
+
+On web01, use the local logger utility to send a syslog message
+
+> sudo systemctl restart rsyslog
+>
+> logger -t test TESTFROMWEB01TOLOG1
 
 
 
