@@ -599,7 +599,7 @@ On web01
 
 > sudo nano /etc/rsyslog.d/sec360.conf
 
-![image](https://github.com/user-attachments/assets/7e9325ac-93db-4efd-b76d-f48445989dc5)
+![image](https://github.com/user-attachments/assets/135a0f63-3cea-4e26-bf1f-f77c2ad2fc50)
 
 > sudo systemctl restart rsyslog
 >
