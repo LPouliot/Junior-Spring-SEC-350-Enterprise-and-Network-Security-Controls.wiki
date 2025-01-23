@@ -13,7 +13,7 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9002)
 
-[Lecture]()
+[Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9002)
 
 [Lab]()
 
