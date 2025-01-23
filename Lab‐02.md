@@ -60,7 +60,7 @@ Once your address design is approved, start configuring the network as started i
 ### Connect Devices to Edge Switch:
 * Connect devices with Copper to appropriate ports
 
-**Verification that Step 1 is complete:**
+### **Verification that Step 1 is complete:**
 * Ping devices on same vlan and same switch
 * Not able to ping different vlans or different switch
 
