@@ -35,9 +35,9 @@ Once your address design is approved, start configuring the network as started i
 [HERE](https://drive.google.com/drive/folders/1Q_vXY364XYh8QvpH8XFqDR1m3CwAuwCr)
 
 
-Edge Configuration - use the following guidelines:
+## Edge Configuration - use the following guidelines:
 
-Configure Edge Switches:
+### Configure Edge Switches:
 * Add vlans to the vlan database
 * * 100 and 110 to all
 * * 130 (Lab1) in East-02 switch only
@@ -47,39 +47,39 @@ Configure Edge Switches:
 * East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
 * West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
 
-Useful Commands:
+### Useful Commands:
 * (config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
 * (config-if-range)switchport access vlan x (defines the vlan for all ports in the range)
 
 
-Configure End User Devices:
+### Configure End User Devices:
 * Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)
 * Assign Student PC's IP's from VLAN 110
 * Assign Lab PC's appropriate IP's
 
-Connect Devices to Edge Switch:
+### Connect Devices to Edge Switch:
 * Connect devices with Copper to appropriate ports
 
-Verification that Step 1 is complete:
+**Verification that Step 1 is complete:**
 * Ping devices on same vlan and same switch
 * Not able to ping different vlans or different switch
 
 ## Configure Trunking
 
-Configure trunk ports for Core switches:
+### Configure trunk ports for Core switches:
 * Add vlans 100, 110, 130, and 140 to the vlan database on Core Switches
 * Configure FastEthernet 0/1 and 0/2 as trunk ports for the appropriate vlans
 
 
-Configure trunk ports for Edge switches:
+### Configure trunk ports for Edge switches:
 * Configure FastEthernet 0/1 as trunk port for the appropriate vlans
 
 
 ## Connect Edge Switches to Core
 
-Create Cross-over cable connection between edge switch and core switch trunk ports
+### Create Cross-over cable connection between edge switch and core switch trunk ports
 
-**Verification: You should now be able to ping between two systems on the same VLAN on different switches**
+### **Verification: You should now be able to ping between two systems on the same VLAN on different switches**
 
 
 ## Enable Routing
@@ -89,21 +89,21 @@ Create Cross-over cable connection between edge switch and core switch trunk por
 * Assign the router addresses from the table in step 1 to:
 * * VLANs 100,110,130, 140 to East-Core
 
-Useful Commands:
+### Useful Commands:
 * (config)ip routing (turns on routing on multilayer switches)
 * (config)interface vlan 100 (brings you into vlan interface config mode)
 * (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
 * NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
 
-**Verification: You should now be able to ping between two systems on different VLANs in EAST**
+### **Verification: You should now be able to ping between two systems on different VLANs in EAST**
 
 
 ## Configure East-West Trunk
 
-Configure Gigabit Ethernet 0/1 on both East and West core switches as trunk ports for defined vlans
+### Configure Gigabit Ethernet 0/1 on both East and West core switches as trunk ports for defined vlans
 
-Copper "cross-over" connector to connect those trunk ports
+### Copper "cross-over" connector to connect those trunk ports
 
 **Verification: You should be able to ping between all devices!**
 
