@@ -179,8 +179,6 @@ Global Config Mode: Device-wide configuration settings
 Interface Config Mode: Configure interface settings
 * Prompt is:    router(config-if)#
 
-![image](https://github.com/user-attachments/assets/61fcfb8a-6e4b-4dcc-be5a-5e9f3e8516e2)
-
 
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-59325b8e-7fff-89de-6075-49b1e57c8745">
 Mode | Access Method | Prompt | About this Mode
@@ -191,6 +189,37 @@ Global configuration | Enter the configure  terminal command from privileged EX
 Interface configuration | Enter the interface command (with a specific interface, such as interface ethernet 0) from global configuration mode. | Router(config-if)# | Use this mode to configure parameters for the router Ethernet and serial interfaces or subinterfaces.
 
 </b><!--EndFragment-->
+
+## Cisco IOS: Helpful Tips
+
+Up Arrow: Displays last entered commands
+
+The question mark ”?”
+*  When in doubt, the ? Will show you all of the options you can type in the current mode or to complete an existing command
+
+
+TAB
+*  The tab key is a great time-saver as it auto-completes a command or word after typing a few letters
+
+
+## Configuring Switchports
+
+Access Ports (for end-devices)
+* Config terminal
+* Config interface port_name-number
+* Switchport mode access
+* Switchport access vlan vlan_id
+
+Trunk ports (to connect switches) 
+* Config terminal
+* Config interface port_name-number
+* Switchport mode trunk
+* Switchport trunk allowed vlan vlan_range
+
+
+
+
+
 
 
 
