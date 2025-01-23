@@ -15,7 +15,7 @@
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9002)
 
-[Lab]()
+[Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9002)
 
 [Assignments]()
 
