@@ -32,3 +32,8 @@ Textbook: [Enterprise Cybersecurity Guide: How to Build a Successful Cyberdefens
 
 ## During the Sony breach, the attackers did a couple things that were not typical. Give one such example and explain what element of the C,I,A triad was affected?
 
+
+
+
+
+
