@@ -11,3 +11,5 @@ By the end of this week students will:
 ## Reading
 * [mandiant-apt1-report.pdf](https://champlain.instructure.com/courses/2409474/files/332404193/download?wrap=1)[ Download mandiant-apt1-report.pdf](https://champlain.instructure.com/courses/2409474/files/332404193/download?download_frd=1) (pages 27-38)
 * [Protip 2.1 - Git for SEC350](https://drive.google.com/file/d/1GfKN9mcwWWzmAqZW2y4dgCQLRSvuch3s/view?usp=sharing)
+
+## [10 most used Nslookup commands](https://www.cloudns.net/blog/10-most-used-nslookup-commands/)
