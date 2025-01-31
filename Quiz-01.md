@@ -9,8 +9,7 @@ Textbook: [Enterprise Cybersecurity Guide: How to Build a Successful Cyberdefens
 
 
 
-## What is the C, I, A triad? 
-* Provide a very brief example attack against each element in the triad.
+## What is the C, I, A triad? Provide a very brief example attack against each element in the triad.
 
 
 
