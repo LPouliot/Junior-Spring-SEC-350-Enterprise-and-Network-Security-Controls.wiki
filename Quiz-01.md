@@ -30,7 +30,7 @@ In order to have a productive cybersecurity mindset, defenders must make assumpt
 
 ## During the Sony breach, the attackers did a couple of things that were not typical. Give one such example and explain what element of the C, I, and A triad was affected?
 
-The cyberattacker of Sony Pictures Entertainment published stolen data from the company, including salaries and personal emails of Sony's executives, putting the reality of the Sony hack into the press and public. This is an attack on confidentiality, as the data was then stolen and publicized for everyone to see. The attacker most likely breached large pools od data and system administrators, allowing them to access credentials to bypass data production and access even more personal data, such as the privatized emails from Sony's executives. Instead of holding it for ransom, the cyberattacker published the private information to expose Sony's internal networks.  
+The cyberattacker of Sony Pictures Entertainment published stolen data from the company, including salaries and personal emails of Sony's executives, putting the reality of the Sony hack into the press and public. This is an attack on confidentiality, as the data was then stolen and publicized for everyone to see. The attacker most likely breached large pools of data and system administrators, allowing them to access credentials to bypass data production and access even more personal data, such as the privatized emails from Sony's executives. Instead of holding it for ransom, the cyberattacker published the private information to expose Sony's internal networks.  
 
 
 
