@@ -17,7 +17,7 @@
 
 [Lab 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9002)
 
-[Lab 2]()
+[Lab 2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9002%E2%80%902)
 
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz-01)
 
