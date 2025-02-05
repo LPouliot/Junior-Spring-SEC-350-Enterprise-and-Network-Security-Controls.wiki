@@ -33,7 +33,7 @@
 
 [Lab 2]()
 
-[Quiz]()
+[Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9002)
 
 ***
 ## Week 4:
