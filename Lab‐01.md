@@ -597,7 +597,7 @@ Configure rsyslog to send logs to log01 via web01:
 
 On web01
 
-> sudo nano /etc/rsyslog.d/sec360.conf
+> sudo nano /etc/rsyslog.d/sec350.conf
 
 ![image](https://github.com/user-attachments/assets/135a0f63-3cea-4e26-bf1f-f77c2ad2fc50)
 
