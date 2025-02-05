@@ -25,7 +25,7 @@
 ***
 ## Week 3: Segmentation
 
-[Overview]()
+[Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9003)
 
 [Lecture]()
 
