@@ -15,7 +15,7 @@ We are going to spend some time this week, exploring how we can control the netw
 [Lab 3.2 - Wazuh](https://docs.google.com/document/d/1LkVF18EnCiv-1CeCOvMyFVsMmziAodWG6tKfnAr0bog/edit?usp=sharing)
 
 # Reading Assignment
-Read the [APT1 Report(https://drive.google.com/open?id=12AMg8vzRuSfiFwmo1L0YsfnBO617-ZjL) from Mandiant (now Fireeye) and then Take the [Quiz](https://champlain.instructure.com/courses/2409474/quizzes/8359573)
+Read the [APT1 Report](https://drive.google.com/open?id=12AMg8vzRuSfiFwmo1L0YsfnBO617-ZjL) from Mandiant (now Fireeye) and then Take the [Quiz](https://champlain.instructure.com/courses/2409474/quizzes/8359573)
 
 
 ## Reading for Next Week
