@@ -23,9 +23,17 @@
 
 
 ***
-## Week 3:
+## Week 3: Segmentation
 
+[Overview]()
 
+[Lecture]()
+
+[Lab 1]()
+
+[Lab 2]()
+
+[Quiz]()
 
 ***
 ## Week 4:
