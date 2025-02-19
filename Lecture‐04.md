@@ -106,12 +106,88 @@ Also need to create LAN-to-WAN and WAN-to-LAN for 6 total
 
 Sets default action and turns on logging
 
+## Step 3 FWO1: Assign the Firewalls to the Zones
+
+The zones are assigned to the interface and the firewalls are created. 
+
+Now, need to assign the firewalls to the zones in the proper direction.
+
+In this case, there are 6 firewall and therefore 6 assignments:
+
+> set zone-policy zone DMZ from WAN firewall name  WAN-to-DMZ
+>
+> set zone-policy zone WAN from DMZ firewall name  DMZ-to-WAN
+>
+> set zone-policy zone DMZ from LAN firewall name  LAN-to-DMZ
+>
+> set zone-policy zone LAN from DMZ firewall name  DMZ-to-LAN
+>
+> set zone-policy zone LAN from WAN firewall name  WAN-to-LAN
+>
+> set zone-policy zone WAN from LAN firewall name  LAN-to-WAN
 
 
+## Step 4 FW01 - Create the Rules per firewall
 
+Example Rules for FW01:
 
+_DMZ-to-LAN_
+* Rule 1 accept established
+* Rule 10 accept dst 172.16.200.10 514/UDP
 
+_DMZ-to-WAN_
+* Rule 1 accept established
+* Rule 10 accept src 172.16.50.3 dst port 123/UDP
+* Rule 20 accept src 172.16.50.4
 
+_LAN-to-DMZ_
+* Rule 10 accept dst 172.16.50.3 80/TCP
+* Rule 20 accept dst 172.16.50.4 3128/TCP
 
+_LAN-to-WAN_
+* Rule 1 accept established
+
+_WAN-to-DMZ_
+* Rule 1 accept established
+* Rule 10 accept dst 172.16.50.3 dst port 80/TCP
+
+_WAN-to-LAN_
+* Rule 1 accept established
+
+## FW-MGMT Notes
+
+2 Zones:
+* LAN - eth0
+* MGMT - eth1
+
+2 Firewalls
+* MGMT to LAN
+* LAN to MGMT
+
+2 zone to firewall assignments
+* LAN from MGMT is firewall MGMT-to-LAN
+* MGMT from LAN is firewall LAN-to-MGMT
+
+Rules...
+
+## IMPORTANT: Checking your current firewall settings
+
+“Show” commands are really helpful when working with and troubleshooting VyOS firewalls
+
+Will show the firewalls and rules:
+> “Show firewall” 
+
+Will show the zone interface assignments and the mapping of firewalls to zones
+> “Show zone-policy”
+
+`“Show”` all by itself is great - as it shows you the full configuration for the device
+
+## The Lab 4.1
+
+We are going to use the deny, log and debug based approach to create enterprise firewall rules on both our fw01 and mgmt firewalls.
+
+* The lab walks you through fw01 configuration
+* There is far less guidance for fw-mgmt, but you should be able to use the lessons you learned on fw01
+* In a follow-on lab, we will fine tune the lab to add other supporting services and traffic flows.
 
 
