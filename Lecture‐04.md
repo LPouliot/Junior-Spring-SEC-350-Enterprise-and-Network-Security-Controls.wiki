@@ -93,11 +93,11 @@ Try an operation you wish to work, and monitor the firewall logs (/var/log/messa
 > set firewall name WAN-to-DMZ default-action drop
 >
 > set firewall name WAN-to-DMZ enable-default-log
-***
+-
 > set firewall name DMZ-to-WAN default-action drop
 >
 > set firewall name DMZ-to-LAN enable-default-log
-***
+-
 > set firewall name LAN-to-DMZ default-action drop
 >
 > set firewall name LAN-to-DMZ enable-default-log
