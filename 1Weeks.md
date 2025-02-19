@@ -40,7 +40,7 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9004)
 
-[Lecture]()
+[Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9004)
 
 [Lab 1]()
 
@@ -51,7 +51,7 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9004)
 
-[Lecture]()
+[Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9004)
 
 [Lab 1]()
 
