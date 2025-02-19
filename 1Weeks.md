@@ -44,7 +44,7 @@
 
 [Lab 1]()
 
-[Quiz]()
+[Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
 ***
 ## Week 5: Lab 1-4 | Phase 2 - Group Presentation
@@ -55,7 +55,7 @@
 
 [Lab 1]()
 
-[Quiz]()
+[Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
 ***
 ## Week 6:
