@@ -31,19 +31,27 @@
 
 [Lab 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9003%E2%80%901)
 
-[Lab 2]()
+[Lab 2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9003%E2%80%902)
 
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9002)
 
 ***
-## Week 4:
+## Week 4: Network Firewalls
 
+[Overview]()
 
+[Lecture]()
+
+[Lab 1]()
 
 ***
-## Week 5:
+## Week 5: Lab 1-4 | Phase 2 - Group Presentation
 
+[Overview]()
 
+[Lecture]()
+
+[Lab 1]()
 
 ***
 ## Week 6:
