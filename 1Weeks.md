@@ -69,9 +69,15 @@
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
 ***
-## Week 7:
+## Week 7: Wazuh and a Web Application Firewall
 
+[Overview]()
 
+[Lecture]()
+
+[Lab 1]()
+
+[Project - 1]()
 
 ***
 ## Week 8:
