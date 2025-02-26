@@ -73,7 +73,7 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9005)
 
-[Lab]()
+[Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9005%E2%80%901)
 
 [Project - 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Project-%E2%80%90-01)
 
