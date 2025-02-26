@@ -10,4 +10,4 @@
 
 ***
 
-## [IP Assignments]()
+## [IP Assignments](https://docs.google.com/spreadsheets/d/1b2PN8MI9R4KJMpjIe3Y_GUfcdrtWAlMXGPzyweu3imY/edit?gid=0#gid=0)
