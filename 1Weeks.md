@@ -71,7 +71,7 @@
 ***
 ## Week 7: Wazuh and a Web Application Firewall
 
-[Overview]()
+[Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9005)
 
 [Lecture]()
 
