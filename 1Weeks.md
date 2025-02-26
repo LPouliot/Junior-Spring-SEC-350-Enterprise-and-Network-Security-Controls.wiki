@@ -42,7 +42,7 @@
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9004)
 
-[Lab 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
+[Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
 
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
@@ -53,7 +53,7 @@
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9004)
 
-[Lab 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
+[Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
 
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
@@ -64,7 +64,7 @@
 
 [Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9004)
 
-[Lab 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
+[Lab](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9004%E2%80%901)
 
 [Quiz](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Quiz%E2%80%9003)
 
@@ -73,9 +73,9 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9005)
 
-[Lab 1]()
+[Lab]()
 
-[Project - 1]()
+[Project - 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Project-%E2%80%90-01)
 
 ***
 ## Week 8:
