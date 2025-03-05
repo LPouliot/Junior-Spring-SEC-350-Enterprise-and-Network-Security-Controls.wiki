@@ -78,8 +78,13 @@
 [Project - 1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Project-%E2%80%90-01)
 
 ***
-## Week 8:
+## Week 8: Port Forwarding and Jump Boxes
 
+[Overview]()
+
+[Lecture]()
+
+[Lab]()
 
 
 ***
