@@ -135,7 +135,7 @@ rw01 is a Linux system based upon Ubuntu (xubuntu) that will be used to test you
 ![image](https://github.com/user-attachments/assets/6628249f-46ed-4d30-802f-85f5359199c8)
 
 Secure your champuser default account by changing the password
-> Pass: Gu!nea
+> 
 
 ![image](https://github.com/user-attachments/assets/b6f51949-6367-4c70-a978-23f74020d97e)
 
@@ -308,7 +308,7 @@ Make sure to change the password for root and the default password for champuser
 
 > useradd lilyadmin
 >
-> passwd lilyadmin
+> 
 > 
 > usermod -aG wheel lilyadmin
 
@@ -420,7 +420,7 @@ Make sure to change the password for root and the default password for champuser
 
 > useradd lilyadmin
 >
-> passwd lilyadmin
+> 
 > 
 > usermod -aG wheel lilyadmin
 
