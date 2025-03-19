@@ -84,6 +84,7 @@ Assessment MUST be submitted before the next class.
 Copy/Paste
 * Remember MGMT01 can get to your github site… as well as all the internal systems.
 
+Check the names of the connections (may not always be ens160)
 
 ##  Visualize the tasks and their order
 
