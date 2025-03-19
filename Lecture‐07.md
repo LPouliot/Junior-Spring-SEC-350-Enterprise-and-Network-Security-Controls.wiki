@@ -18,6 +18,7 @@ WKS01 should pick up a DHCP address
 ## Research Tasks
 
 DHCP
+* enabling firewall, have to find out what / it is
 
 Nginx Web Server (on any ubuntu system)
 
