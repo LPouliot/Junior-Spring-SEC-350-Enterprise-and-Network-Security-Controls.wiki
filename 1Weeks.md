@@ -92,7 +92,7 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9007)
 
-[Lecture]()
+[Lecture](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lecture%E2%80%9007)
 
 [Prep Guide]()
 
