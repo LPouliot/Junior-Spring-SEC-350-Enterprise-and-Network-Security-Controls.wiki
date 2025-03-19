@@ -88,9 +88,13 @@
 
 
 ***
-## Week 9:
+## Week 9:  Module 7 - Assessment Prep
 
+[Overview]()
 
+[Lecture]()
+
+[Prep Guide]()
 
 ***
 ## Week 10:
