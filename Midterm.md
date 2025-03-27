@@ -37,8 +37,8 @@ For the assessment, you will be given a 3 zone network to configure that consist
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8fe64dcc-7fff-32a8-0701-822ef81c5e85"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:12pt;font-family:'Times New Roman',serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
 VM Name | Type | Zone/Mask/IP
 -- | -- | --
-Edge01 | Vyos | WAN/24 (10.0.17.140)(DfG) DMZ/29 (172.16.50.2)(DfG) LAN/24 (172.16.150.2)(DfG)
-Fw-mgmt | Vyos | LAN/24 (172.16.150.3)(DfG)  MGMT/28 (172.16.200.2)(DfG)
+Edge01 | Vyos | WAN/24 (10.0.17.140)(DfG) - DMZ/29 (172.16.50.2)(DfG) - LAN/24 (172.16.150.2)(DfG)
+Fw-mgmt | Vyos | LAN/24 (172.16.150.3)(DfG) - MGMT/28 (172.16.200.2)(DfG)
 Nginx | Ubuntu | DMZ/29 (172.16.50.3)
 Jump | Ubuntu | DMZ/29 (172.16.50.4) Changed to 172.16.150.12
 Traveler | Windows | WAN/24 (10.0.17.40)
