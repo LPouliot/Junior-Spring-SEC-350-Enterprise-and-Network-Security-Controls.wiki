@@ -181,7 +181,7 @@ Install a Wazuh Agent on nginx
 Run the test shown below. SSH to nginx (from another host) Create a failed login attempt followed by a valid one and elevate to root.  This is shown in the following screenshot.
 >
 > Move Jump VM to LAN and give it a new IP address and Default Address
--
+
 > ID: 172.16.150.12/24
 >
 > Gateway: 172.16.150.2
