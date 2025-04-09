@@ -102,8 +102,13 @@
 [Midterm]
 
 ***
-## Week 11:
+## Week 11: Remote Access
 
+[Group Lab]
+
+[Group Project]
+
+[Assignments]
 
 
 ***
