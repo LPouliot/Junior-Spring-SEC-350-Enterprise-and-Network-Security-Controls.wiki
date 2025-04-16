@@ -110,7 +110,7 @@
 
 [Group Project]
 
-[Assignments]
+[Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Technical-Drawing)
 
 
 ***
