@@ -127,7 +127,7 @@
 ***
 ## Week 13:
 
-[Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9011)
+[Overview]()
 
 [Group 9.2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%902)
 
