@@ -108,7 +108,7 @@
 
 [Group 9.1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%901)
 
-[Group 9.2]
+[Group 9.2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%902)
 
 [Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Technical-Drawing)
 
@@ -116,12 +116,22 @@
 ***
 ## Week 12:
 
+[Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9011)
 
+[Group 9.1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%901)
+
+[Group 9.2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%902)
+
+[Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Technical-Drawing)
 
 ***
 ## Week 13:
 
+[Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9011)
 
+[Group 9.2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%902)
+
+[Lab 10.1]
 
 ***
 ## Week 14:
