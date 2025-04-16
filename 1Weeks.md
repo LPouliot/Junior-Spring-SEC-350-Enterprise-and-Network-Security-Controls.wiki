@@ -106,9 +106,9 @@
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9011)
 
-[Group Lab]
+[Group 9.1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%901)
 
-[Group Project]
+[Group 9.2]
 
 [Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Technical-Drawing)
 
