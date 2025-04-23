@@ -1,3 +1,3 @@
 # The Final Technical Drawing
 
-![image](https://github.com/user-attachments/assets/7c75b553-5d6a-4040-b31b-dd42b1cb8065)
+![image](https://github.com/user-attachments/assets/d89e6e89-7a89-471c-bdbe-1308f35080d3)
