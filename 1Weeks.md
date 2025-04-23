@@ -114,7 +114,7 @@
 
 
 ***
-## Week 12:
+## Week 12: Remote Access
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9011)
 
@@ -125,17 +125,19 @@
 [Assignments](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Technical-Drawing)
 
 ***
-## Week 13:
+## Week 13: Remote Access
 
 [Overview](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Overview%E2%80%9013)
 
 [Group 9.2](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9009%E2%80%902)
 
-[Lab 10.1]
 
 ***
-## Week 14:
+## Week 14: Windows Logging
 
+[Overview]
+
+[Lab 10.1](https://github.com/LPouliot/Junior-Spring-SEC-350-Enterprise-and-Network-Security-Controls/wiki/Lab%E2%80%9010%E2%80%901)
 
 
 ***
